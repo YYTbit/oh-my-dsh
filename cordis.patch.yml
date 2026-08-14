@@ -1,0 +1,10 @@
+- insert:
+    - id: oh-my-dsh
+      name: oh-my-dsh
+      inject: [systemPrompt]
+      config:
+        enableAutopilot: true
+        enableDeepwork: true
+        enableReview: true
+        enableReflect: true
+        maxParallel: 3
